@@ -65,7 +65,7 @@
     "typescript": "^2.1.0",
     "ui-router-typedoc-themes": "^1.0.2",
     "webpack": "^1.13.0",
-    "webpack-dev-server": "^1.14.1"
+    "webpack-dev-server": "^5.2.6"
   },
   "jest": {
     "rootDir": "src",
